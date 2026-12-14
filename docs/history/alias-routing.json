@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "repository": "Bowc92/Adapt2us-Vela",
+  "productId": "vela",
+  "scope": "historical-routing-only; preserve existing source and architecture",
+  "primaryRecords": [
+    {
+      "id": "P022",
+      "name": "ADAPT2US Automotive diagnostics",
+      "aliasesVerbatim": "Adapt2US Automotive, authorized vehicle diagnostics",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P042",
+      "name": "OmniVAL",
+      "aliasesVerbatim": "OmniView (historical corrected term), OmniVAL Marketplace, OmniVAL Technologies, Inc. (proposed)",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P043",
+      "name": "OmniVAL Core Engine",
+      "aliasesVerbatim": "Object Graph, Valuation, Prediction, Action, Integration",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P044",
+      "name": "ACAOS",
+      "aliasesVerbatim": "Adaptive Cognitive Asset Operating System, OmniVAL-OS, OS Layer",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P045",
+      "name": "BuildKit",
+      "aliasesVerbatim": "OmniVAL BuildKit",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P046",
+      "name": "OmniVAL Auto",
+      "aliasesVerbatim": "OmniVAL-Auto",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P047",
+      "name": "OmniVAL Marketplace",
+      "aliasesVerbatim": "OmniVAL Market, OmniVAL-Marketplace",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P048",
+      "name": "OmniVAL-Robotics",
+      "aliasesVerbatim": "OmniVAL Robotics",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P051",
+      "name": "OmniVAL Home",
+      "aliasesVerbatim": "None specifically verified",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P052",
+      "name": "OmniVAL Industry",
+      "aliasesVerbatim": "None specifically verified",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P053",
+      "name": "OmniVAL Enterprise",
+      "aliasesVerbatim": "None specifically verified",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P054",
+      "name": "OmniVAL Security",
+      "aliasesVerbatim": "None specifically verified",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P055",
+      "name": "OmniVAL Gov",
+      "aliasesVerbatim": "None specifically verified",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P056",
+      "name": "OmniVAL Cloud",
+      "aliasesVerbatim": "None specifically verified",
+      "role": "primary-owner",
+      "resolution": "routed"
+    }
+  ],
+  "relatedRecords": [
+    {
+      "id": "P025",
+      "name": "Vela / FreeGate memory approach",
+      "role": "reference-only"
+    },
+    {
+      "id": "P049",
+      "name": "OmniVAL Technologies, Inc.",
+      "role": "reference-only"
+    }
+  ],
+  "aliasGroups": [
+    {
+      "aliases": [
+        "OmniVal",
+        "OmniView",
+        "ACAOS",
+        "Adaptive Cognitive Asset Operating System",
+        "OmniVAL-OS",
+        "OmniVAL BuildKit",
+        "VELA Project Lab v0.1",
+        "VELA Forge"
+      ],
+      "role": "current-destination-or-custody",
+      "note": "owner confirmed OmniVal is VELA; module boundaries unverified"
+    }
+  ],
+  "architecture": {
+    "path": "docs/history/CONSOLIDATED_ARCHITECTURE.md",
+    "baselineBlobSha": "07a8ccd1045bd8b699767015f0bd2f0d10790428"
+  },
+  "rule": "Historical names are discovery keys, not separate products or proof of migrated code. Keep original branches, source, licenses and existing behavior. Do not change runtime or publish private archives based on this index."
+}
