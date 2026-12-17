@@ -1,12 +1,14 @@
 """Local mission graph. No agent execution or remote calls."""
 import sqlite3
+from .assets import Inventory
 from contextlib import closing
 
-class Missions:
+class Missions(Inventory):
     def __init__(self,path):
         self.path=path
         with closing(sqlite3.connect(path)) as db,db:
             db.execute("CREATE TABLE IF NOT EXISTS missions(workspace TEXT NOT NULL,id TEXT NOT NULL,goal TEXT NOT NULL,parent TEXT,status TEXT NOT NULL,PRIMARY KEY(workspace,id))")
+        super().__init__(path)
     def create(self,workspace,id,goal,parent=None):
         if not all(isinstance(x,str) and 0<len(x)<=200 for x in (workspace,id)) or not isinstance(goal,str) or not 0<len(goal)<=4000:
             raise ValueError("Invalid mission")
